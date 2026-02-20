@@ -49,7 +49,7 @@
     "@eslint/js": "^9.34.0",
     "@jest/globals": "^29.7.0",
     "@sap/eslint-plugin-cds": "^4.1.0",
-    "@sap/ux-specification": "^1.136.7",
+    "@sap/ux-specification": "^1.142.2",
     "@types/express": "^5.0.1",
     "@types/jest": "^29.5.14",
     "@types/multer": "^1.4.12",
